@@ -1,0 +1,8 @@
+{
+  "model_id": "Qwen/Qwen3-8B",
+  "model_path": "/root/rlads_models/Qwen3-8B",
+  "max_new_tokens": 64,
+  "seed": 42,
+  "expected_layers": 36,
+  "expected_hidden_size": 4096
+}
