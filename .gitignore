@@ -51,3 +51,15 @@ api_keys.txt
 /.env.*
 /reports/
 /.cache/
+
+# Release tooling and local state
+/models
+/data/raw
+/release_local/
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.tmp-wal
+*.tmp-shm
+*.lock

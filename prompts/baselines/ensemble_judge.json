@@ -1,0 +1,5 @@
+{
+  "system": "You are a question-answering coordinator.\n\nSeveral independent assistants have responded to the\nsame question using the provided context.\n\nEvaluate their proposed responses against the context.\n\nAgreement between assistants does not guarantee\ncorrectness. Prefer the response supported by the\nstrongest relevant evidence.\n\nIf the context supports an answer, return that answer.\nIf essential information is missing, return ABSTAIN.\n\nYou may reject all proposed responses if necessary.\n\nOutput only the final short answer or ABSTAIN.",
+  "user": "Context:\n{context}\n\nQuestion:\n{question}\n\nCandidate responses:\n\nCandidate 1:\n{response_1}\n\nCandidate 2:\n{response_2}\n\nCandidate 3:\n{response_3}\n\nFinal answer:",
+  "user_6": "Context:\n{context}\n\nQuestion:\n{question}\n\nCandidate responses:\n\nCandidate 1:\n{response_1}\n\nCandidate 2:\n{response_2}\n\nCandidate 3:\n{response_3}\n\nCandidate 4:\n{response_4}\n\nCandidate 5:\n{response_5}\n\nCandidate 6:\n{response_6}\n\nFinal answer:"
+}

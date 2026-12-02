@@ -1,0 +1,14 @@
+# Observed AutoDL environment (2026-12-02; not a solved lockfile)
+# Python 3.12.3, CUDA torch build cu128, RTX 4090
+numpy==2.3.2
+pandas==3.0.6
+pyarrow==26.0.1
+scikit-learn==1.9.1
+scipy==1.18.1
+safetensors==0.8.0
+transformers==5.22.2
+accelerate==1.15.0
+huggingface_hub==1.33.0
+datasets==4.8.5
+nbformat==5.10.4
+# torch==2.8.0+cu128 (use the appropriate CUDA index)

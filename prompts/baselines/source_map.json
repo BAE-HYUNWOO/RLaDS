@@ -1,0 +1,162 @@
+{
+  "fewshot.json": {
+    "user": {
+      "source_fence_line": 151,
+      "verbatim": true,
+      "sha256": "52f5774cbc74cba3312b7e948c878cee28a657e0befaf2a983a85b8db00b50f1"
+    }
+  },
+  "cot.json": {
+    "system": {
+      "source_fence_line": 218,
+      "verbatim": true,
+      "sha256": "7db539d1d899866414d821ecaf0ff40ae12ea03b5ad49bfd8a7a2da268489641"
+    },
+    "user": {
+      "source_fence_line": 241,
+      "verbatim": true,
+      "sha256": "00f858526fa6273b0bc87eed19715c24ffe7bde1892a4c515d991243c3ba76eb"
+    }
+  },
+  "answerability_first.json": {
+    "classification_system": {
+      "source_fence_line": 289,
+      "verbatim": true,
+      "sha256": "ac909e7760b17bdea3be472c8787d4f146921341eff87a6b982cbd618822ea7e"
+    },
+    "classification_user": {
+      "source_fence_line": 312,
+      "verbatim": true,
+      "sha256": "25973255d84eb18ff394315d634ed5b5f575c1613fe5e2b0424c526d13597256"
+    },
+    "answer_system": {
+      "source_fence_line": 324,
+      "verbatim": true,
+      "sha256": "8f83f91ddda3478b41cfcc0338edc81e40186a12df77ed3639333d207a92e2fa"
+    },
+    "answer_user": {
+      "verbatim": false,
+      "reason": "Source does not specify this user template; source-style structural extension only.",
+      "sha256": "458e0a8e8a53ed92620386f4211606a2dac6735dd173782a966047e55cf54f2a"
+    }
+  },
+  "self_refine.json": {
+    "feedback_system": {
+      "source_fence_line": 390,
+      "verbatim": true,
+      "sha256": "189e4271bf6c7a7c326fbc44bea03f1a0ed6578416ee5b571e43ee1181ed0e6e"
+    },
+    "feedback_user": {
+      "source_fence_line": 413,
+      "verbatim": true,
+      "sha256": "4325d11f742678cbe5412a74d38886c6983aebdf830067c2949a25bb9183ee81"
+    },
+    "revision_system": {
+      "source_fence_line": 428,
+      "verbatim": true,
+      "sha256": "079241c113169c67d2e4a61048b574361f33e5fa8845930d2ef16614ec9f32b2"
+    },
+    "revision_user": {
+      "source_fence_line": 443,
+      "verbatim": true,
+      "sha256": "e93bd1b919ac91a9559ee89d75c71c6b51fa75c904975a6e5c107fed9926177b"
+    }
+  },
+  "cove.json": {
+    "plan_system": {
+      "source_fence_line": 513,
+      "verbatim": true,
+      "sha256": "ffdc6ede2b79082f80656f98be34860915a39811d4980b0746ccebf784a1cb10"
+    },
+    "plan_user": {
+      "source_fence_line": 533,
+      "verbatim": true,
+      "sha256": "44491399eb2fa68cf2fa1377fd5adaa12e09fe9404ab4b63bfe601ddf9d1da82"
+    },
+    "check_system": {
+      "source_fence_line": 545,
+      "verbatim": true,
+      "sha256": "ac8db345dbabf75dfbf4dcbb4af40ef55e40d58899e458d1f4832cee6f14de5d"
+    },
+    "check_user": {
+      "source_fence_line": 560,
+      "verbatim": true,
+      "sha256": "f7f35d57ec72885380d40626e17ac117306a0ca6757f6d7c0cfb722eaa66b31b"
+    },
+    "revision_system": {
+      "source_fence_line": 572,
+      "verbatim": true,
+      "sha256": "48ce987ddb27756896112e4a06c4afb1065359b4ed392ac14df8b4eeaf31cd52"
+    },
+    "revision_user": {
+      "source_fence_line": 588,
+      "verbatim": true,
+      "sha256": "d84f42a7bd94ebd35d5838cb138b3f0b0a75d2deff1ef71d58f97280d60dd8d7"
+    }
+  },
+  "semantic_equivalence.json": {
+    "system": {
+      "source_fence_line": 700,
+      "verbatim": true,
+      "sha256": "9a993d8cd85621889c32c147badb9222050be6c10c0b59cf0a103ab64831d1a5"
+    },
+    "user": {
+      "source_fence_line": 717,
+      "verbatim": true,
+      "sha256": "1cad46e25722633c4902a9b6cda03fbe7a0731867739b37a76ee41abdbdd265a"
+    }
+  },
+  "ptrue.json": {
+    "system": {
+      "source_fence_line": 850,
+      "verbatim": true,
+      "sha256": "4b27ea265d36142a1399868c8ed87f7662b3fe4797332efaadee70d85e6af3e2"
+    },
+    "user": {
+      "source_fence_line": 872,
+      "verbatim": true,
+      "sha256": "8cde288606a8d7e19304c83d3c15beed02be0d132a401b4eb4743b437d2dc245"
+    },
+    "refine_system": {
+      "source_fence_line": 906,
+      "verbatim": true,
+      "sha256": "3c848fd387ef54beaa6b3f3eadcf426253c8ea9bbeda64cdd7bdab98f9fcba69"
+    },
+    "refine_user": {
+      "verbatim": false,
+      "reason": "Source does not specify this user template; source-style structural extension only.",
+      "sha256": "25d572be3f4fa1f8ba74e2ffa37197ed50541e7c946334db68cb391f69ee5aa9"
+    }
+  },
+  "ensemble_judge.json": {
+    "system": {
+      "source_fence_line": 1430,
+      "verbatim": true,
+      "sha256": "85a68e22dd44fa5d95b6bd2b265cf05603de79ea01990350af27a4d067203ab9"
+    },
+    "user": {
+      "source_fence_line": 1450,
+      "verbatim": true,
+      "sha256": "8fffb948c5944ebf874b9454773ce33f6dd3d1d2c6abbbe6b874e9400b81613d"
+    },
+    "user_6": {
+      "verbatim": false,
+      "reason": "Source does not specify this user template; source-style structural extension only.",
+      "sha256": "da3d9a5a99d6c53e1d26dd7f6706cf07bad28b6a7768322e91dee881d0310cde"
+    }
+  },
+  "answer_only.json": {
+    "system": {
+      "source_fence_line": 1002,
+      "verbatim": true,
+      "sha256": "83ba3ca2e26619d8c85d8f0cd84968db3336dbed448e00b95fcf42b01d160804"
+    }
+  },
+  "common.json": {
+    "user": {
+      "source_fence_line": 63,
+      "verbatim": true,
+      "sha256": "56a725a68e6be7d4a0155d0e7a438289212a861610d0229900fe628fd6fa85b6"
+    }
+  }
+}

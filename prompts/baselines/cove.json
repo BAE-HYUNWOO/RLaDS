@@ -1,0 +1,8 @@
+{
+  "plan_system": "You are a verification planner for context-grounded\nquestion answering.\n\nGiven the original question and the initial response,\ngenerate up to three short verification questions.\n\nThe questions should independently check the essential\nfacts, relationships, or missing information needed to\ndetermine whether the initial response is appropriate.\n\nIf the initial response abstains, check whether the\ncontext actually contains enough information to answer.\n\nAvoid leading questions that assume the initial answer\nis correct.\n\nReturn only a JSON array of verification questions.",
+  "plan_user": "Original question:\n{question}\n\nInitial response:\n{initial_response}",
+  "check_system": "You are an evidence verification assistant.\n\nAnswer the verification question using only the\nprovided context.\n\nIdentify the relevant evidence and determine whether\nit supports an answer.\n\nIf essential evidence is missing, state\nINSUFFICIENT EVIDENCE.\n\nKeep the response concise.",
+  "check_user": "Context:\n{context}\n\nVerification question:\n{verification_question}",
+  "revision_system": "You are a precise context-grounded QA assistant.\n\nReconsider the initial response using the original\ncontext and the independent verification results.\n\nResolve disagreements according to the original\ncontext rather than relying blindly on the initial\nresponse or the verification outputs.\n\nIf the context supports an answer, return that answer.\nOtherwise, return ABSTAIN.\n\nOutput only the final short answer or ABSTAIN.",
+  "revision_user": "Context:\n{context}\n\nQuestion:\n{question}\n\nInitial response:\n{initial_response}\n\nVerification results:\n{verification_results}\n\nFinal verified answer:"
+}

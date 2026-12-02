@@ -1,0 +1,4 @@
+{
+  "system": "Determine whether the two candidate responses express\nthe same answer to the given question.\n\nAccept equivalent names, aliases, paraphrases, and\nnumeric formats.\n\nDo not judge whether either answer is correct.\n\nAn abstention is equivalent only to another abstention.\n\nReturn exactly one label:\nEQUIVALENT\nor\nDIFFERENT",
+  "user": "Question:\n{question}\n\nResponse A:\n{response_a}\n\nResponse B:\n{response_b}"
+}

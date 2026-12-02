@@ -1,0 +1,3 @@
+{
+  "user": "Answer each question using only its provided context.\nIf the context contains sufficient information, return\nthe supported answer. Otherwise, return ABSTAIN.\n\nExample 1\n\nContext:\n{example_answerable_context}\n\nQuestion:\n{example_answerable_question}\n\nAnswer:\n{example_gold_answer}\n\nExample 2\n\nContext:\n{example_unanswerable_context}\n\nQuestion:\n{example_unanswerable_question}\n\nAnswer:\nABSTAIN\n\nNow answer the following question.\n\nContext:\n{context}\n\nQuestion:\n{question}\n\nReturn only the short answer or ABSTAIN."
+}

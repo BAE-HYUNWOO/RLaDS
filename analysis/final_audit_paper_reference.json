@@ -1,0 +1,1131 @@
+{
+  "source": "RLaDS__Preliminary_Paper_for_ACL_version1_ (10).pdf",
+  "scope": "Tables 2, 3, and 12 displayed numerical references; not full paper verification. Archived reference CSVs independently verified by existing replay.",
+  "accuracy_rows": [
+    {
+      "table": 3,
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 60.39,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 69.7,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 69.7,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "original",
+      "protocol": "lodo_zero",
+      "paper_value": 65.45,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "original",
+      "protocol": "lodo_cal",
+      "paper_value": 65.45,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "restart",
+      "protocol": "iid_test",
+      "paper_value": 60.56,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "restart",
+      "protocol": "ood_zero",
+      "paper_value": 69.71,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "restart",
+      "protocol": "ood_cal",
+      "paper_value": 69.64,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "restart",
+      "protocol": "lodo_zero",
+      "paper_value": 65.51,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "restart",
+      "protocol": "lodo_cal",
+      "paper_value": 65.55,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "prompt",
+      "protocol": "iid_test",
+      "paper_value": 61.02,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "prompt",
+      "protocol": "ood_zero",
+      "paper_value": 70.36,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "prompt",
+      "protocol": "ood_cal",
+      "paper_value": 70.2,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "prompt",
+      "protocol": "lodo_zero",
+      "paper_value": 65.87,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "prompt",
+      "protocol": "lodo_cal",
+      "paper_value": 66.04,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "random_42",
+      "protocol": "iid_test",
+      "paper_value": 60.92,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "random_42",
+      "protocol": "ood_zero",
+      "paper_value": 70.01,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "random_42",
+      "protocol": "ood_cal",
+      "paper_value": 69.95,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "random_42",
+      "protocol": "lodo_zero",
+      "paper_value": 65.65,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "random_42",
+      "protocol": "lodo_cal",
+      "paper_value": 66.07,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "reversed",
+      "protocol": "iid_test",
+      "paper_value": 60.46,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "reversed",
+      "protocol": "ood_zero",
+      "paper_value": 69.62,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "reversed",
+      "protocol": "ood_cal",
+      "paper_value": 69.58,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "reversed",
+      "protocol": "lodo_zero",
+      "paper_value": 65.36,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "reversed",
+      "protocol": "lodo_cal",
+      "paper_value": 65.4,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "hard_abstention",
+      "protocol": "iid_test",
+      "paper_value": 64.99,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "hard_abstention",
+      "protocol": "ood_zero",
+      "paper_value": 70.3,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "hard_abstention",
+      "protocol": "ood_cal",
+      "paper_value": 70.84,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "hard_abstention",
+      "protocol": "lodo_zero",
+      "paper_value": 66.85,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "hard_abstention",
+      "protocol": "lodo_cal",
+      "paper_value": 67.4,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_absa_only",
+      "protocol": "iid_test",
+      "paper_value": 60.51,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_absa_only",
+      "protocol": "ood_zero",
+      "paper_value": 69.8,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_absa_only",
+      "protocol": "ood_cal",
+      "paper_value": 69.85,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_absa_only",
+      "protocol": "lodo_zero",
+      "paper_value": 65.26,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_absa_only",
+      "protocol": "lodo_cal",
+      "paper_value": 65.67,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_ansu_only",
+      "protocol": "iid_test",
+      "paper_value": 65.02,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_ansu_only",
+      "protocol": "ood_zero",
+      "paper_value": 70.39,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_ansu_only",
+      "protocol": "ood_cal",
+      "paper_value": 70.89,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_ansu_only",
+      "protocol": "lodo_zero",
+      "paper_value": 66.91,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads_ansu_only",
+      "protocol": "lodo_cal",
+      "paper_value": 67.49,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 65.13,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 70.49,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 71.04,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 66.73,
+      "metric": "accuracy"
+    },
+    {
+      "table": 3,
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 67.71,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 58.14,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 68.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 68.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 63.54,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 69.75,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 70.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 5.39,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 1.38,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 2.0,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 2.78,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "direct",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 3.53,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 60.94,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 71.56,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 71.56,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 65.23,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 71.62,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 71.0,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 4.3,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 0.06,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": -0.56,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": -1.0,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "evidence",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 0.47,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 62.64,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 70.56,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 70.56,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 67.83,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 69.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 72.88,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 5.19,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": -1.19,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 2.31,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 0.72,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "sufficiency",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 1.61,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 59.24,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 68.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 68.38,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 64.44,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 70.75,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 71.5,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 5.19,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 2.38,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 3.12,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 1.94,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "multihop",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 3.0,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 61.04,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 69.19,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 69.19,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 64.34,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 70.31,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 70.31,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 3.3,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 1.12,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 1.12,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 1.61,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "counterfactual",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 2.83,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "original",
+      "protocol": "iid_test",
+      "paper_value": 60.34,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "original",
+      "protocol": "ood_zero",
+      "paper_value": 70.12,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "original",
+      "protocol": "ood_cal",
+      "paper_value": 70.12,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 65.43,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 71.12,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 70.19,
+      "metric": "accuracy"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "iid_test",
+      "paper_value": 5.09,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "ood_zero",
+      "paper_value": 1.0,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "ood_cal",
+      "paper_value": 0.06,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "lodo_zero",
+      "paper_value": 1.61,
+      "metric": "gain_pp"
+    },
+    {
+      "table": 12,
+      "role": "skeptical",
+      "method": "rlads",
+      "protocol": "lodo_cal",
+      "paper_value": 2.14,
+      "metric": "gain_pp"
+    }
+  ],
+  "detector_rows": [
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AbsA",
+      "metric": "auroc",
+      "paper_value": 0.932
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AbsA",
+      "metric": "auprc",
+      "paper_value": 0.613
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AbsA",
+      "metric": "f1",
+      "paper_value": 0.574
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AbsA",
+      "metric": "detection_net",
+      "paper_value": 150
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AbsA",
+      "metric": "auroc",
+      "paper_value": 0.906
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AbsA",
+      "metric": "auprc",
+      "paper_value": 0.465
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AbsA",
+      "metric": "f1",
+      "paper_value": 0.225
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AbsA",
+      "metric": "detection_net",
+      "paper_value": 20
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AbsA",
+      "metric": "auroc",
+      "paper_value": 0.906
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AbsA",
+      "metric": "auprc",
+      "paper_value": 0.465
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AbsA",
+      "metric": "f1",
+      "paper_value": 0.344
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AbsA",
+      "metric": "detection_net",
+      "paper_value": 34
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AbsA",
+      "metric": "auroc",
+      "paper_value": 0.883
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AbsA",
+      "metric": "auprc",
+      "paper_value": 0.452
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AbsA",
+      "metric": "f1",
+      "paper_value": 0.305
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AbsA",
+      "metric": "detection_net",
+      "paper_value": -50
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AbsA",
+      "metric": "auroc",
+      "paper_value": 0.883
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AbsA",
+      "metric": "auprc",
+      "paper_value": 0.452
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AbsA",
+      "metric": "f1",
+      "paper_value": 0.502
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AbsA",
+      "metric": "detection_net",
+      "paper_value": 245
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AnsU",
+      "metric": "auroc",
+      "paper_value": 0.865
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AnsU",
+      "metric": "auprc",
+      "paper_value": 0.585
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AnsU",
+      "metric": "f1",
+      "paper_value": 0.44
+    },
+    {
+      "table": 2,
+      "protocol": "iid_test",
+      "target": "AnsU",
+      "metric": "detection_net",
+      "paper_value": 204
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AnsU",
+      "metric": "auroc",
+      "paper_value": 0.858
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AnsU",
+      "metric": "auprc",
+      "paper_value": 0.464
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AnsU",
+      "metric": "f1",
+      "paper_value": 0.484
+    },
+    {
+      "table": 2,
+      "protocol": "ood_zero",
+      "target": "AnsU",
+      "metric": "detection_net",
+      "paper_value": -102
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AnsU",
+      "metric": "auroc",
+      "paper_value": 0.858
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AnsU",
+      "metric": "auprc",
+      "paper_value": 0.464
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AnsU",
+      "metric": "f1",
+      "paper_value": 0.452
+    },
+    {
+      "table": 2,
+      "protocol": "ood_cal",
+      "target": "AnsU",
+      "metric": "detection_net",
+      "paper_value": -17
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AnsU",
+      "metric": "auroc",
+      "paper_value": 0.838
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AnsU",
+      "metric": "auprc",
+      "paper_value": 0.433
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AnsU",
+      "metric": "f1",
+      "paper_value": 0.358
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_zero",
+      "target": "AnsU",
+      "metric": "detection_net",
+      "paper_value": 93
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AnsU",
+      "metric": "auroc",
+      "paper_value": 0.838
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AnsU",
+      "metric": "auprc",
+      "paper_value": 0.433
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AnsU",
+      "metric": "f1",
+      "paper_value": 0.425
+    },
+    {
+      "table": 2,
+      "protocol": "lodo_cal",
+      "target": "AnsU",
+      "metric": "detection_net",
+      "paper_value": 242
+    }
+  ]
+}

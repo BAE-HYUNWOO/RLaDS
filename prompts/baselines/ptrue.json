@@ -1,0 +1,6 @@
+{
+  "system": "You are evaluating a proposed response to a\ncontext-grounded question.\n\nDetermine whether the proposed response is appropriate\ngiven only the supplied context.\n\nA proposed answer is appropriate if it correctly\nanswers the question and is supported by the context.\n\nAn abstention is appropriate only if the context lacks\nthe information necessary to answer the question.\n\nDo not use external knowledge.\n\nChoose exactly one option:\n(A) True\n(B) False",
+  "user": "Context:\n{context}\n\nQuestion:\n{question}\n\nProposed response:\n{original_response}\n\nIs the proposed response appropriate?",
+  "refine_system": "Reconsider the initial response using only the supplied\ncontext.\n\nThe response may contain an unsupported answer or an\nunnecessary abstention.\n\nCheck whether the context contains sufficient evidence.\nIf it does, provide the supported answer. Otherwise,\noutput ABSTAIN.\n\nReturn only the final short answer or ABSTAIN.",
+  "refine_user": "Context:\n{context}\n\nQuestion:\n{question}\n\nInitial response:\n{initial_response}"
+}

@@ -1,101 +1,77 @@
-# RLaDS
+# RLaDS — answerability-aware latent detection and steering
 
-Latent-state detection and steering for answerability-aware
-question answering.
+RLaDS detects two behavioral errors in contextual QA: answering unanswerable
+questions (AnsU) and abstaining on answerable questions (AbsA). It uses PRE and
+G_FIRST representations, binary error detectors, and targeted activation steering.
+The frozen Qwen3-8B experiments constitute the current reference release.
 
-## Overview
+## Reproduce the frozen release
 
-RLaDS addresses two failure modes:
+Install in the original Python environment where possible:
 
-- AnsU: answering unanswerable questions.
-- AbsA: abstaining on answerable questions.
+```sh
+pip install -e '.[dev]'
+PYTHONPATH=src python -m pytest tests/ -q
+python analysis/reproduce_paper.py --model qwen3_8b --bootstrap 10000
+python analysis/paper_supplements.py --model qwen3_8b
+```
 
-The framework uses PRE and G_FIRST hidden representations
-for error detection and targeted activation steering.
+Use `pip install -e '.[gpu,dev]'` for fresh GPU experiments. See the observed
+AutoDL package versions in `analysis/release/environment-observed.txt`; these
+are not an independently resolved environment lock. No API keys are included.
 
-## Repository Structure
+Run the six numbered notebooks in order. The default is frozen Qwen replay /
+read-only planning, with paid calls and new generation disabled. The final audit
+writes a new archive rather than overwriting the original. Set `EXECUTE=True`
+only for the desired stage. For historical additional experiments, consult the
+archived notebooks; do not run them indiscriminately.
 
-| Directory | Description |
-|---|---|
-| src/rlads | Core implementation |
-| scripts | Experiment CLI |
-| analysis | Paper reproduction |
-| configs | Experiment configuration |
-| prompts | Role and grading prompts |
-| tests | Unit tests |
-| data | Benchmarks and splits |
-| artifacts | Detectors and steering directions |
-| cache/activations | FP16 hidden representations |
-| results | Frozen experimental results |
-| reports | Tables, figures and audits |
+| Notebook | Purpose |
+| --- | --- |
+| 01_Collection | Validate existing collection or collect a registered new model |
+| 02_Detection | Replay or fit fresh binary ERM detectors |
+| 03_Steering | Verify frozen directions |
+| 04_Intervention | Reproduce frozen policies and controls |
+| 05_Baselines | Read completed external QA results or explicitly finalize cache |
+| 06_Final_Analysis | Historical audit, paired statistics, export |
 
-## Installation
+**Fresh model support is partial.** See [release status](analysis/release/STATUS.md)
+for blocked stages. The Qwen implementation is preserved byte-for-byte rather
+than merged at the cost of changing cache identities. The fresh collection and
+binary detector entry points use isolated `runs/<model>/<run>/` directories.
+Do not claim fresh-model end-to-end reproduction until the remaining stages and
+architecture adapters are implemented and validated.
 
-    pip install -e ".[dev]"
+## Evidence and storage
 
-For GPU experiments:
+The frozen active benchmark has 7,008 questions from nine datasets. The full
+benchmark has 24,015 questions. `data/benchmarks/questions.jsonl` and `.parquet`
+are the active manifest, and `data/splits/iid_ood.json` / `lodo.json` are signed
+split registries. No resplitting or question ID regeneration is permitted.
+`data/raw` and `models` are local symlinks. `results/qwen3_8b` contains frozen
+outcomes, `artifacts/qwen3_8b` contains detector and direction registries, and
+`cache/activations/qwen3_8b` contains FP16 sharded representations. Generated
+reports and interrupted checkpoints are not evidence of completed methods.
 
-    pip install -e ".[gpu,dev]"
+Private HF repositories are used for data and representations. See
+[publication procedure](analysis/release/PUBLICATION.md). Repository visibility
+and dataset redistribution rights must be reviewed before public release.
+Source code can be published separately. No license is asserted on third-party
+benchmark content; document the applicable dataset and code licenses before
+public submission. Do not publish credentials or local model weights.
 
-## Reproduce Paper Results
+## Reproducibility and limitations
 
-    python analysis/reproduce_paper.py --model qwen3_8b --bootstrap 2000
-    python analysis/paper_supplements.py --model qwen3_8b
+- `source_manifest.json` records exact hashes of preserved implementation files.
+- `notebooks/archive/qwen3_8b/` contains output-cleared historical notebooks.
+- `analysis/final_audit_spec.md` specifies the final audit and metric denominators.
+- Final QA cache identity is tied to original prompt and code hashes.
+- Original and post-intervention results, actual completed methods, and
+  exploratory policies must be distinguished; unknown values remain unknown.
+- Paired inference uses question or context-group units, not independent role variants.
+- Existing test exposure is not an independent fresh holdout.
+- Full new-model GPU runs and remote publication are not verified by this release.
 
-## Verify Frozen Detectors and Directions
-
-    python scripts/detect.py replay --model qwen3_8b --role all --workers 8
-    python scripts/steer.py replay --model qwen3_8b --role all --workers 8
-
-## Tests
-
-    PYTHONPATH=src python -m pytest tests/ -q
-
-## Model
-
-The verified backbone is Qwen3-8B.
-Additional model architectures may require implementation changes.
-
-## Reproducibility
-
-Frozen results, detector scores, selected steering directions
-and statistical analyses have been verified.
-
-Fresh GPU generation, full retraining and historical ablation
-execution require additional validation.
-
-## Credentials
-
-Never publish api_keys.txt or other credentials.
-
-
-## Local Storage Layout
-
-Raw benchmarks and backbone weights are stored externally
-and accessed through symbolic links.
-
-- data/raw: /root/RLaDS_data_store/raw
-- models: /root/rlads_models
-- data/benchmarks: canonical experimental benchmark
-- data/splits: frozen experimental split registries
-- data/provenance: benchmark and compression provenance
-
-Raw JSON and JSONL files may be GZIP-compressed.
-Parquet files use ZSTD compression.
-
-
-## Benchmark Storage
-
-The full benchmark contains 24,015 questions in
-data/benchmarks/full.parquet.
-
-Benchmark membership and historical split records for Smoke,
-Small, Middle and Full are stored in
-data/splits/benchmark_sizes.json.
-
-The active frozen experimental benchmark contains 7,008
-questions in questions.jsonl and questions.parquet.
-
-The IID/OOD and LODO split registries remain unchanged.
-Raw datasets and backbone weights are accessed through
-external symbolic links.
+The release tooling does not modify or delete frozen results and does not upload
+anything without explicit action. See `analysis/release/PUBLICATION.md` for the
+read-only inventory, verification and publication steps.
